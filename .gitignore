@@ -1,0 +1,45 @@
+# =============== #
+# Unity generated #
+# =============== #
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build results
+[Bb]uild/
+[Bb]uilds/
+[Ll]ibrary/
+[Ll]ogs/
+[Tt]emp/
+[Oo]bj/
+[Bb]in/
+MemoryCaptures/
+
+# IDE
+.vs/
+.idea/
+*.sln
+*.csproj
+*.unityproj
+*.pidb
+*.user
+*.userprefs
+
+# Unity auto-generated
+*.apk
+*.aab
+*.unitypackage
+
+# Debug & Crash
+*.stacktrace
+*.crash
+*.dmp
+
+# Addressables & AssetBundles
+/ServerData
+/[Aa]ssets/[Ss]treamingAssets/aa/*
+/[Aa]ssets/[Ss]treamingAssets/AssetBundles/*
+
+# Local settings
+UserSettings/
